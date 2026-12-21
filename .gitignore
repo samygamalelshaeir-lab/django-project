@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+
+# Environments
+.venv/
+venv/
+
+# Logs
+*.log
